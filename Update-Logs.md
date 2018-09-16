@@ -1,4 +1,10 @@
-**2018-09-16 11:25**
+2018-09-16 11:50
+---
+
+>  Tag [v1.0](https://github.com/Anderson-Lu/gofasion/tree/v1.0) is released ! 
+
+2018-09-16 11:25
+---
 
 ##### Add `ValueFloat64N(spec int)` and `ValueFloat32N(spec int)` method. 
 
