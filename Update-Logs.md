@@ -1,6 +1,3 @@
-Welcome to the gofasion wiki!
----
-
 **2018-09-16 11:25**
 
 ##### Add `ValueFloat64N(spec int)` and `ValueFloat32N(spec int)` method. 
